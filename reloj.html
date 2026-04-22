@@ -358,10 +358,129 @@
     .tutorial-card h3 { font-size: 1.5em; margin-bottom: 12px; color: #333; }
     .tutorial-card p  { color: #555; font-size: .95em; line-height: 1.6; margin-bottom: 16px; }
 
+    /* ── Profile selector ── */
+    .profiles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .profile-card {
+      background: white;
+      border-radius: 18px;
+      padding: 16px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+      box-shadow: 0 6px 0 rgba(0,0,0,0.12);
+      border: 3px solid transparent;
+    }
+    .profile-card:hover { transform: translateY(-4px); box-shadow: 0 10px 0 rgba(0,0,0,0.12); }
+    .profile-card.active { border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(255,215,0,.3), 0 6px 0 rgba(0,0,0,0.12); }
+    .profile-avatar {
+      font-size: 2.5em;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .profile-name { font-weight: 800; font-size: .9em; color: #333; margin-bottom: 2px; }
+    .profile-stats { font-size: .75em; color: #777; }
+
+    .new-profile-btn {
+      background: white;
+      border-radius: 18px;
+      padding: 16px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 6px 0 rgba(0,0,0,0.12);
+      border: 2px dashed #54A0FF;
+      font-size: 2em;
+    }
+    .new-profile-btn:hover { transform: translateY(-4px); box-shadow: 0 10px 0 rgba(0,0,0,0.12); }
+
+    /* ── Modal dialog ── */
+    .modal-overlay {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,.7);
+      z-index: 600;
+      display: flex; align-items: center; justify-content: center;
+      animation: fadeIn .3s ease;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 28px;
+      padding: 30px 24px;
+      max-width: 380px; width: 90%;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,.3);
+    }
+    .modal-card h3 { font-size: 1.4em; margin-bottom: 16px; color: #333; }
+    .modal-card input {
+      width: 100%;
+      padding: 12px;
+      font-size: 1em;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .modal-card input:focus { outline: none; border-color: var(--blue); }
+    .avatar-selector {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 16px 0;
+    }
+    .avatar-btn {
+      font-size: 2em;
+      padding: 8px;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      background: white;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .avatar-btn:hover { transform: scale(1.15); }
+    .avatar-btn.selected { border-color: var(--yellow); box-shadow: 0 0 0 2px rgba(255,215,0,.3); }
+    .modal-buttons {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .modal-buttons button { flex: 1; }
+
+    /* ── Reset level modal ── */
+    .confirm-modal { text-align: center; }
+    .confirm-modal p { color: #555; font-size: .95em; line-height: 1.6; margin-bottom: 16px; }
+
+    /* ── Reset button on levels ── */
+    .level-card-actions {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      margin-top: 8px;
+    }
+    .reset-btn {
+      font-size: .7em;
+      padding: 3px 8px;
+      background: #FFE5E5;
+      color: var(--red);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: all .2s;
+    }
+    .reset-btn:hover { background: var(--red); color: white; }
+
     /* ── Responsive ── */
     @media (max-width: 420px) {
       .levels-grid { grid-template-columns: repeat(2, 1fr); }
       .answer-btn  { font-size: 1.1em; padding: 14px 8px; }
+      .profiles-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -373,10 +492,10 @@
 
 <script>
 // ═══════════════════════════════════════════════════════
-//  STATE
+//  STATE & PROFILES
 // ═══════════════════════════════════════════════════════
 const S = {
-  mode: 'welcome',       // welcome | levels | tutorial | game | levelComplete | allComplete
+  mode: 'profiles',      // profiles | welcome | levels | game | levelComplete | allComplete
   currentLevel: 1,
   currentQ: 0,
   totalQ: 10,
@@ -387,17 +506,87 @@ const S = {
   showingFeedback: false,
   // interactive clock
   iH: 12, iM: 0,
+  // profiles
+  profiles: [],
+  currentProfile: null,
 };
 
-function loadProgress() {
-  try {
-    const d = JSON.parse(localStorage.getItem('clockGame_v2') || '{}');
-    if (d.stars)    S.stars    = d.stars;
-    if (d.unlocked) S.unlocked = d.unlocked;
-  } catch(_) {}
+const AVATARS = ['👦','👧','🦊','🐻','🐼','🐨','🦁','🐯','🦋','🐉','🚀','⭐'];
+
+function createDefaultProfile(name = 'Jugador 1') {
+  return {
+    id: Date.now(),
+    name,
+    avatar: AVATARS[randInt(0, AVATARS.length - 1)],
+    stars: [0, 0, 0, 0, 0],
+    unlocked: [true, false, false, false, false],
+  };
 }
-function saveProgress() {
-  localStorage.setItem('clockGame_v2', JSON.stringify({ stars: S.stars, unlocked: S.unlocked }));
+
+function loadProfiles() {
+  try {
+    const data = JSON.parse(localStorage.getItem('clockGame_profiles_v1') || '{}');
+    S.profiles = data.profiles || [];
+    S.currentProfile = data.currentProfile;
+    if (S.profiles.length === 0) {
+      createProfile('Jugador 1');
+    }
+    if (!S.currentProfile && S.profiles.length > 0) {
+      S.currentProfile = S.profiles[0].id;
+    }
+    loadProfileData();
+  } catch(_) {
+    if (S.profiles.length === 0) createProfile('Jugador 1');
+  }
+}
+
+function saveProfiles() {
+  localStorage.setItem('clockGame_profiles_v1', JSON.stringify({
+    profiles: S.profiles,
+    currentProfile: S.currentProfile,
+  }));
+  saveProfileData();
+}
+
+function loadProfileData() {
+  const prof = S.profiles.find(p => p.id === S.currentProfile);
+  if (prof) {
+    S.stars = prof.stars;
+    S.unlocked = prof.unlocked;
+  }
+}
+
+function saveProfileData() {
+  const prof = S.profiles.find(p => p.id === S.currentProfile);
+  if (prof) {
+    prof.stars = S.stars;
+    prof.unlocked = S.unlocked;
+  }
+  saveProfiles();
+}
+
+function createProfile(name) {
+  const prof = createDefaultProfile(name);
+  S.profiles.push(prof);
+  S.currentProfile = prof.id;
+  saveProfiles();
+  loadProfileData();
+}
+
+function switchProfile(id) {
+  saveProfileData();
+  S.currentProfile = id;
+  loadProfileData();
+  saveProfiles();
+}
+
+function deleteProfile(id) {
+  S.profiles = S.profiles.filter(p => p.id !== id);
+  if (S.currentProfile === id) {
+    S.currentProfile = S.profiles.length > 0 ? S.profiles[0].id : null;
+  }
+  saveProfiles();
+  loadProfileData();
 }
 
 // ═══════════════════════════════════════════════════════
@@ -809,11 +998,47 @@ const app = document.getElementById('app');
 
 function render() {
   const { mode } = S;
-  if      (mode === 'welcome')       renderWelcome();
+  if      (mode === 'profiles')      renderProfiles();
+  else if (mode === 'welcome')       renderWelcome();
   else if (mode === 'levels')        renderLevels();
   else if (mode === 'game')          renderGame();
   else if (mode === 'levelComplete') renderLevelComplete();
   else if (mode === 'allComplete')   renderAllComplete();
+}
+
+// ── PROFILES ──────────────────────────────────────────
+function renderProfiles() {
+  const prof = S.profiles.find(p => p.id === S.currentProfile);
+  const profilesHtml = S.profiles.map(p => `
+    <div class="profile-card ${p.id === S.currentProfile ? 'active' : ''}"
+         onclick="switchProfile(${p.id}); render()">
+      <span class="profile-avatar">${p.avatar}</span>
+      <div class="profile-name">${p.name}</div>
+      <div class="profile-stats">⭐ ${p.stars.reduce((a,b)=>a+b,0)}/15</div>
+    </div>`).join('');
+
+  app.innerHTML = `
+  <div class="screen active" style="gap:16px; max-width:480px;">
+    <h1 class="title" style="font-size:2.2em;">👥 Mis Perfiles</h1>
+
+    <div class="card" style="display:flex; flex-direction:column; gap:12px;">
+      <div class="profiles-grid">${profilesHtml}</div>
+      <button class="new-profile-btn" onclick="showNewProfileModal()">➕</button>
+    </div>
+
+    <div style="display:flex; gap:10px; width:100%; flex-wrap:wrap; justify-content:center;">
+      <button class="btn btn-green" style="flex:1; min-width:160px;"
+              onclick="goWelcome()">
+        ▶ Jugar
+      </button>
+      ${S.profiles.length > 1 ? `
+        <button class="btn btn-ghost btn-sm" style="color:#F44;"
+                onclick="showDeleteProfileModal('${S.currentProfile}')">
+          🗑️ Eliminar
+        </button>
+      ` : ''}
+    </div>
+  </div>`;
 }
 
 // ── WELCOME ──────────────────────────────────────────
@@ -842,6 +1067,7 @@ function renderWelcome() {
 
 // ── LEVELS ───────────────────────────────────────────
 function renderLevels() {
+  const prof = S.profiles.find(p => p.id === S.currentProfile);
   const cards = LEVELS.map((lv, i) => {
     const locked = !S.unlocked[i];
     const s = S.stars[i];
@@ -854,13 +1080,25 @@ function renderLevels() {
       <div class="lv-name">${lv.name}</div>
       <div class="lv-desc">${lv.desc}</div>
       <div class="lv-stars">${starsHtml}</div>
-      ${locked ? '<div style="font-size:1.4em">🔒</div>' : ''}
+      ${locked ? '<div style="font-size:1.4em">🔒</div>' : `
+        <div class="level-card-actions">
+          <span></span>
+          <button class="reset-btn" onclick="event.stopPropagation(); showResetLevelModal(${i+1})">
+            ↻ Reset
+          </button>
+        </div>
+      `}
     </div>`;
   }).join('');
 
   app.innerHTML = `
   <div class="screen active" style="gap:20px; max-width:520px;">
-    <h2 class="title" style="font-size:1.9em;">🗺️ Elige tu nivel</h2>
+    <div style="display:flex; align-items:center; gap:12px; justify-content:center; width:100%;">
+      <h2 class="title" style="font-size:1.9em; margin:0;">🗺️ Elige tu nivel</h2>
+      <button class="btn btn-ghost btn-sm" style="padding:6px 12px; font-size:0.8em;" onclick="goProfiles()">
+        👥
+      </button>
+    </div>
     <div class="levels-grid">${cards}</div>
     <button class="btn btn-ghost" onclick="goWelcome()">← Volver</button>
   </div>`;
@@ -1231,7 +1469,6 @@ function setFeedback(text, type) {
 //  NAVIGATION
 // ═══════════════════════════════════════════════════════
 function startFromBeginning() {
-  // Find first unlocked level
   let lv = 1;
   for (let i = 0; i < S.unlocked.length; i++) {
     if (S.unlocked[i]) lv = i + 1;
@@ -1253,14 +1490,123 @@ function selectLevel(n) {
 
 function retryLevel()   { selectLevel(S.currentLevel); }
 function nextLevel()    { if (S.currentLevel < LEVELS.length) selectLevel(S.currentLevel + 1); }
-function goWelcome()    { S.mode = 'welcome';  render(); }
-function goLevels()     { S.mode = 'levels';   render(); }
+function goProfiles()   { saveProfileData(); S.mode = 'profiles'; render(); }
+function goWelcome()    { S.mode = 'welcome'; render(); }
+function goLevels()     { S.mode = 'levels'; render(); }
 function goAllComplete(){ S.mode = 'allComplete'; render(); }
+
+// ═══════════════════════════════════════════════════════
+//  MODALS
+// ═══════════════════════════════════════════════════════
+function showModal(title, content, buttons) {
+  const btnHtml = buttons.map(b => `
+    <button class="btn ${b.style || 'btn-primary'}" onclick="${b.onclick}">
+      ${b.text}
+    </button>`).join('');
+
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay';
+  overlay.innerHTML = `
+    <div class="modal-card">
+      <h3>${title}</h3>
+      ${content}
+      <div class="modal-buttons">${btnHtml}</div>
+    </div>`;
+
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) closeModal();
+  });
+
+  document.body.appendChild(overlay);
+  window._currentModal = overlay;
+}
+
+function closeModal() {
+  window._currentModal?.remove();
+  window._currentModal = null;
+}
+
+function showNewProfileModal() {
+  let selectedAvatar = AVATARS[0];
+  const avatarHtml = AVATARS.map(a => `
+    <button class="avatar-btn ${a === selectedAvatar ? 'selected' : ''}"
+            onclick="this.parentElement.querySelectorAll('.avatar-btn').forEach(b=>b.classList.remove('selected'));
+                     this.classList.add('selected');
+                     selectedAvatar='${a}'">
+      ${a}
+    </button>`).join('');
+
+  const content = `
+    <input type="text" id="profileNameInput" placeholder="Nombre del perfil" value="Jugador">
+    <div>Avatar:</div>
+    <div class="avatar-selector">${avatarHtml}</div>`;
+
+  showModal('👥 Nuevo Perfil', content, [
+    {
+      text: '✓ Crear',
+      style: 'btn-green',
+      onclick: `() => {
+        const name = document.getElementById('profileNameInput').value || 'Jugador';
+        createProfile(name);
+        S.profiles[S.profiles.length-1].avatar = selectedAvatar;
+        saveProfiles();
+        closeModal();
+        render();
+      }`
+    },
+    {
+      text: 'Cancelar',
+      style: 'btn-ghost',
+      onclick: 'closeModal'
+    }
+  ]);
+
+  document.getElementById('profileNameInput').focus();
+}
+
+function showDeleteProfileModal(id) {
+  const content = '<p>¿Estás seguro de que quieres eliminar este perfil y todos sus datos?</p>';
+
+  showModal('🗑️ Eliminar Perfil', content, [
+    {
+      text: 'Eliminar',
+      style: 'btn-primary',
+      onclick: `() => { deleteProfile(${id}); closeModal(); render(); }`
+    },
+    {
+      text: 'Cancelar',
+      style: 'btn-ghost',
+      onclick: 'closeModal'
+    }
+  ]);
+}
+
+function showResetLevelModal(levelNum) {
+  const content = '<p>¿Quieres reiniciar este nivel?<br>Se perderán todas las estrellas.</p>';
+
+  showModal('↻ Reiniciar Nivel', content, [
+    {
+      text: 'Reiniciar',
+      style: 'btn-primary',
+      onclick: `() => {
+        S.stars[${levelNum-1}] = 0;
+        saveProfileData();
+        closeModal();
+        render();
+      }`
+    },
+    {
+      text: 'Cancelar',
+      style: 'btn-ghost',
+      onclick: 'closeModal'
+    }
+  ]);
+}
 
 // ═══════════════════════════════════════════════════════
 //  INIT
 // ═══════════════════════════════════════════════════════
-loadProgress();
+loadProfiles();
 spawnBgStars();
 render();
 </script>
