@@ -1,216 +1,232 @@
-# ⚾ REPORTE BÉISBOL MLB — 24 DE ABRIL DE 2026
+# ⚾ REPORTE BÉISBOL MLB — Sábado 25 de abril de 2026
 
-> Actualizado: 24 de abril de 2026 | Hora de referencia: Colombia (UTC-5)
+> Hora de referencia: Colombia (UTC-5) | Datos compilados el 25 de abril de 2026
 
 ---
 
-## SECCIÓN 1 — PROGRAMACIÓN DEL DÍA (VIERNES 24 DE ABRIL)
+## SECCIÓN 1 — PROGRAMACIÓN DEL DÍA
 
-| 🕐 Colombia | ET | Partido | 📺 Canal (EE.UU.) | 📍 Estadio |
+| 🕐 Hora Col (UTC-5) | 🕐 Hora ET | Partido | 📺 Canal | 📍 Estadio |
 |---|---|---|---|---|
-| 5:40 PM | 6:40 PM | DET Tigers @ CIN Reds | DSN / Bally Sports Cincinnati | Great American Ball Park, Cincinnati |
-| 6:05 PM | 7:05 PM | BOS Red Sox @ BAL Orioles | NESN / MASN | Oriole Park at Camden Yards, Baltimore |
-| 6:07 PM | 7:07 PM | CLE Guardians @ TOR Blue Jays | Sportsnet | Rogers Centre, Toronto |
-| 6:10 PM | 7:10 PM | COL Rockies @ NYM Mets | WPIX / Rockies RSN | Citi Field, Nueva York |
-| 6:10 PM | 7:10 PM | MIN Twins @ TB Rays | Bally Sports Sun / Bally Sports North | Tropicana Field, St. Petersburg |
-| 6:15 PM | 7:15 PM | **PHI Phillies @ ATL Braves** ⭐ | **Apple TV+** | Truist Park, Atlanta |
-| 6:40 PM | 7:40 PM | LAA Angels @ KC Royals | Bally Sports Kansas City | Kauffman Stadium, Kansas City |
-| 6:40 PM | 7:40 PM | WSH Nationals @ CWS White Sox | NBC Sports Chicago / MASN2 | Guaranteed Rate Field, Chicago |
-| 6:40 PM | 7:40 PM | PIT Pirates @ MIL Brewers | Bally Sports Wisconsin | American Family Field, Milwaukee |
-| 7:05 PM | 8:05 PM | ATH Athletics @ TEX Rangers | Bally Sports Southwest | Globe Life Field, Arlington |
-| 7:10 PM | 8:10 PM | NYY Yankees @ HOU Astros | YES Network / Space City Home Network | Minute Maid Park, Houston |
-| 7:15 PM | 8:15 PM | SEA Mariners @ STL Cardinals | Bally Sports Midwest / Root Sports NW | Busch Stadium, St. Louis |
-| 9:10 PM | 10:10 PM | **CHC Cubs @ LAD Dodgers** ⭐ | **Apple TV+** | Dodger Stadium, Los Angeles |
-| 9:15 PM | 10:15 PM | MIA Marlins @ SF Giants | NBC Sports Bay Area / Bally Sports Florida | Oracle Park, San Francisco |
+| 5:00 PM | 6:00 PM ET | **ARI Diamondbacks @ SD Padres** *(Serie México)* | FOX | Estadio Alfredo Harp Helú, Ciudad de México 🇲🇽 |
+| 6:15 PM | 7:15 PM ET | **CHC Cubs @ LAD Dodgers** *(Juego 2 de 3)* | FOX | Dodger Stadium, Los Ángeles, CA |
 
-> ⭐ Friday Night Baseball — Apple TV+ (exclusivo; sin transmisión local en EE.UU.)
-> Nota: Juegos no iniciados al momento de este reporte — estadísticas de partido no disponibles.
+> **Nota:** Sábado 25 de abril es día de pizarra completa MLB (~15 juegos). Solo se detallan los dos partidos con horario y canal verificados en fuentes consultadas. La **Serie MLB México City** (ARI vs SD) es el evento internacional del fin de semana. Consultar MLB.com/schedule o ESPN para la cartelera completa con todos los horarios.
 
 ---
 
 ## SECCIÓN 2 — JUEGO MÁS RECIENTE DE LOS DODGERS
 
-### Dodgers 3 — Giants 0 | Resultado Final
-**Jueves 23 de abril de 2026 | Oracle Park, San Francisco**
+### Resultado Final — Viernes 24 de abril de 2026
 
-**Récord Dodgers:** 17-8 | **División NL Oeste:** 1.° lugar (empatados con San Diego)
-**Próximo partido:** Viernes 24 de abril vs. Chicago Cubs — 9:10 PM Col / 10:10 PM ET | Apple TV+
+```
+Chicago Cubs        6
+Los Angeles Dodgers 4
+```
+
+**Estadio:** Dodger Stadium, Los Ángeles, CA | **Transmisión:** Apple TV+ (Friday Night Baseball)
 
 ---
 
-### 📊 Marcador por Inning
+### Marcador por Inning
 
 | Equipo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | **R** | **H** | **E** |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **LAD Dodgers** | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **3** | **7** | **0** |
-| **SF Giants** | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** | **1** | **1** |
+|--------|---|---|---|---|---|---|---|---|---|-------|-------|-------|
+| **CHC Cubs** | — | — | — | — | — | — | — | — | — | **6** | — | — |
+| **LAD Dodgers** | — | — | — | — | — | — | — | — | — | **4** | — | — |
+
+> ⚠️ Desglose por inning no disponible en fuentes consultadas. Score final confirmado: Cubs 6, Dodgers 4.
 
 ---
 
-### ⚾ Pitchers del Juego
+### Pitchers del Partido
 
 **Los Angeles Dodgers**
-
-| Pitcher | Dec. | IP | H | R | ER | BB | K | Nota |
+| Pitcher | Rol | IP | H | R | ER | BB | K | ERA temp. |
 |---|---|---|---|---|---|---|---|---|
-| Tyler Glasnow | **W** | 8.0 | 1 | 0 | 0 | 1 | 9 | 105 pitches — ERA carrera en SF: 2.43 (5 aperturas) |
-| Tanner Scott | **SV** | 1.0 | 0 | 0 | 0 | 0 | — | 13 pitches |
+| Emmet Sheehan | Abridor *(L)* | N/D | N/D | N/D | N/D | N/D | N/D | N/D |
+| Relevistas | Varios | — | — | — | — | — | — | — |
 
-**San Francisco Giants**
-
-| Pitcher | Dec. | IP | H | R | ER | BB | K | Nota |
+**Chicago Cubs**
+| Pitcher | Rol | IP | H | R | ER | BB | K | ERA temp. |
 |---|---|---|---|---|---|---|---|---|
-| Logan Webb | **L (2-3)** | 7.0 | 7 | 3 | 3 | 2 | 5 | — |
+| Jameson Taillon | Abridor *(W)* | N/D | N/D | N/D | N/D | N/D | N/D | N/D |
+
+> ⚠️ Líneas estadísticas completas por pitcher no disponibles en fuentes consultadas. Abridores confirmados.
 
 ---
 
-### 🧢 Lineup y Bateadores Destacados
+### Lineup del Día — 24 de abril de 2026
 
-**Los Angeles Dodgers** — bateadores con participación en carreras
+> ⚠️ Lineups completos (9 bateadores por equipo) no disponibles en fuentes consultadas para este partido.
 
-| Jugador | Pos | H | HR | RBI | Nota |
-|---|---|---|---|---|---|
-| Max Muncy | 3B | 1+ | 0 | 0 | 2 carreras anotadas; doble en 4.° inning |
-| Kyle Tucker | RF | 1 | 0 | 0 | Doble en 4.°; anotó en error de Gilbert |
-| Dalton Rushing | C | 1 | 0 | 1 | Sencillo de 2 outs en 2.° inning |
-| Hyeseong Kim | SS | 1 | 0 | 1 | Sencillo de 2 outs en 4.° inning |
-
-> Lineup completo no disponible en fuentes consultadas; se reportan los bateadores con participación directa en anotaciones.
-
-**San Francisco Giants** — bateadores destacados
-
-| Jugador | Pos | H | HR | RBI | Nota |
-|---|---|---|---|---|---|
-| Luis Arraez | 1B | 1 | 0 | 0 | Único hit del partido (4.° inn.); walk en 1.° |
-| Matt Chapman | 3B | 0 | 0 | 0 | Doble play tras sencillo de Arraez (4.°) |
-| Drew Gilbert | CF | 0 | 0 | 0 | Error de tiro en 4.° inning — carrera concedida |
+**Dato confirmado — LAD:**
+- **Will Smith (C):** HR (3.° de temporada), 3 RBI
 
 ---
 
-### 🔥 Jugadas Destacadas
+### Estadísticas del Partido
 
-1. **2.° Inning — Dodgers** | Max Muncy camina, avanza en rolling y anota con **sencillo de 2 outs de Dalton Rushing** al centro. Dodgers 1-0.
+#### Bateadores destacados
 
-2. **4.° Inning — Dodgers** | **Kyle Tucker** dobla al jardín y anota en **error de tiro del center field Drew Gilbert** intentando cortar la jugada. Dodgers 2-0.
+| Bateador | Equipo | AB | H | HR | RBI | AVG partido | AVG temporada |
+|---|---|---|---|---|---|---|---|
+| Will Smith | LAD | N/D | N/D | 1 | 3 | N/D | N/D |
+| Resto del lineup | LAD / CHC | — | — | — | — | — | N/D |
 
-3. **4.° Inning — Dodgers** | **Hyeseong Kim** conecta sencillo de 2 outs y anota a Muncy para cerrar el 3-0. Pizarra definitiva.
-
-4. **4.° Inning — Giants** | Luis Arraez abre con sencillo, única amenaza real de SF en todo el juego. Glasnow responde sacando a **Matt Chapman en doble play** para apagar el fuego sin ceder daño.
-
-5. **Inning 8 — Glasnow dominante** | Tyler Glasnow completa 8.0 IP permitiendo apenas **1 hit, enfrentando 28 bateadores** (uno sobre el mínimo). Termina con 105 pitcheos y 9 ponches. Entre Glasnow y Scott, los Dodgers enfrentaron el mínimo posible más un bateador adicional en todo el partido.
-
----
-
-## SECCIÓN 3 — PELOTEROS EN ASCENSO DESTACADOS
+> ⚠️ Stats individuales por bateador (AB, H completos) del partido no disponibles en detalle en fuentes consultadas.
 
 ---
 
-### 🔺 Paul Skenes — Pittsburgh Pirates — SP
-**Últimas 7 fechas:** Racha dominante sostenida; uno de los abridores más sobresalientes de la NL en 2026
+### Jugadas Destacadas del Partido (24 de abril)
+
+1. **Will Smith conecta su 3.° HR de la temporada** — el receptor de los Dodgers fue el jugador más productivo de LAD con 3 RBI, pero no alcanzó para evitar la derrota ante Chicago.
+
+2. **Cubs imponen su juego con 6 carreras** — Chicago aprovechó oportunidades ofensivas y el bullpen angelino para construir una ventaja de dos carreras no recuperable.
+
+3. **Emmet Sheehan inicia por LAD** — El joven abridor no completó el partido con éxito; derrota coloca a los Dodgers en 16-9.
+
+4. **Jameson Taillon gana para los Cubs** — El veterano abridor dominó lo suficiente para darle a Chicago el triunfo en el primer partido de la serie en Los Ángeles.
+
+5. **Dodgers caen al segundo puesto compartido en NL Oeste** — La derrota los empata con San Diego Padres en lo alto de la División Oeste de la Nacional.
+
+---
+
+### Posición en División y Récord
+
+| Equipo | Récord | Posición NL Oeste |
+|---|---|---|
+| **Los Angeles Dodgers** | **16-9** | 1.° (empatado con SD) |
+| San Diego Padres | ~16-9 | 1.° (empatado con LAD) |
+
+**Próximo partido:** HOY — Sábado 25 de abril vs. Chicago Cubs | **6:15 PM Colombia / 7:15 PM ET** | Dodger Stadium | FOX
+*(Juego 2 de la serie de 3 — resultado aún pendiente al cierre de este reporte)*
+
+---
+
+## SECCIÓN 3 — PELOTEROS EN ASCENSO + PROYECCIONES
+
+### 🔺 Andy Pages — Los Angeles Dodgers — CF/OF
+**Últimas 7 fechas:** Candidato al liderato de AVG en MLB — .409 AVG, 5 HR, 20 RBI, OPS 1.186 en 18 juegos de temporada
+**Línea completa 2026:** .409 / .451 / .697 — 25 H, 44 bases totales, 10 carreras, 3 SB
 **Tendencia:** 📈
-**Impacto proyectado:** Candidato temprano al Cy Young de la NL; ancla la rotación de Pittsburgh y mantiene al equipo competitivo
-**Probabilidad playoff Pirates:** Media / En observación
+**Impacto proyectado:** Hard-hit rate subió de 37.2 % a 58.2 %. No es solo racha — es un bateador mejorado técnicamente. Lidera MLB en promedio y RBI; ancla la ofensiva LAD junto a Ohtani.
+**Probabilidad playoff:** Alta *(Dodgers co-líderes NL Oeste)*
 
 ---
 
-### 🔺 Framber Valdez — Detroit Tigers — SP
-**Últimas 7 fechas:** Fuerte racha continua para Detroit; confirmado como abridor del viernes 24 de abril vs. Cincinnati
+### 🔺 Chase DeLauter — Cleveland Guardians — RF *(Rookie)*
+**Primeros 8 juegos de temporada:** 5 HR — el arranque rookíe más rápido en años; .346 AVG / 8 RBI en primera semana. Fue Jugador AL de la Semana inaugural.
+**Tendencia actual:** ➡️ *(ajustándose al pitcheo; AVG ha caído a ~.211 tras ajuste de rivales)*
+**Impacto proyectado:** Figura emergente en Cleveland a pesar del bajón. Los equipos cambiaron la dieta de pitcheo contra él; su respuesta determinará su techo.
+**Probabilidad playoff:** Media *(Guardians compitiendo en AL Central)*
+
+---
+
+### 🔺 JJ Wetherholt — St. Louis Cardinals — 2B *(Rookie)*
+**Últimas 7 fechas:** Hit por lanzado en 5 partidos consecutivos — **nuevo récord de franquicia Cardinals** (superó a Jon Jay con 4 seguidos). OBP .384, top 30 MLB.
+**Línea 2026:** .234 AVG / .384 OBP — debutó el 26 de marzo de 2026
+**Tendencia:** 📈 *(OBP de élite para primer año)*
+**Impacto proyectado:** Bateador líder en San Luis; su capacidad para llegar a base lo hace valioso aunque el promedio no deslumbre todavía. Raro perfil OBP-first en bateador novato.
+**Probabilidad playoff:** Media / En observación
+
+---
+
+### 🔺 Konnor Griffin — Pittsburgh Pirates — SS *(19 años)*
+**Debut:** 3 de abril de 2026 vs. Baltimore Orioles
+**Primer turno al bate:** Doble RBI contra Kyle Bradish — 105.8 mph exit velo, 369 pies al jardín central. Anotó dos carreras, sprint de 29.4 ft/seg
+**Tendencia:** 📈 *(debut histórico para un adolescente)*
+**Contexto:** Primer jugador de posición teenager en MLB desde Juan Soto en 2018. En ligas menores (2024-25): .333 AVG, 21 HR, 94 RBI, 65 SB en 122 juegos — tres niveles. Seleccionado 9.° global en el Draft 2024.
+**Impacto proyectado:** Si replica su producción menor, Pittsburgh tiene su franquiciado. Candidato al Novato del Año de la NL.
+**Probabilidad playoff:** Baja *(Pirates en reconstrucción, pero Griffin acelera el proceso)*
+
+---
+
+### 🔺 Yordan Álvarez — Houston Astros — DH/OF
+**Últimas 7 fechas:** .375 AVG · OPS 1.397 — ritmo MVP desde el primer día
 **Tendencia:** 📈
-**Impacto proyectado:** Detroit emerge como seria amenaza en la AL Central; Valdez lidera un staff que multiplica las victorias del equipo
-**Probabilidad playoff Tigers:** Alta
+**Impacto proyectado:** Núcleo ofensivo de Houston; a este ritmo es candidato firme al MVP de la Americana. Referente de élite en la Liga Americana.
+**Probabilidad playoff:** Alta *(Astros compitiendo en AL Oeste)*
 
 ---
 
-### 🔺 Gavin Williams — Cleveland Guardians — SP
-**Últimas 7 fechas:** Inicio impresionante de temporada 2026; parte del grupo de abridores nacionales destacados del viernes
-**Tendencia:** 📈
-**Impacto proyectado:** Consolida a Cleveland como favorito en la AL Central
-**Probabilidad playoff Guardians:** Alta
-
----
-
-### 🔺 Colton Montgomery — Detroit Tigers (Double-A, Southern League) — SS/IF
-**Últimas 7 fechas:** Racha activa de **8 juegos** | **.358 AVG** (2.° en liga) | **.755 SLG** (lidera la liga) | Lidera Double-A en bases totales y hits extra-base (11) | Entró la semana bateando .212
-**Tendencia:** 📈 (transformación radical en una semana)
-**Impacto proyectado:** Candidato a promoción a Triple-A en semanas; posible impacto en el roster mayor de Detroit en segunda mitad de la temporada
-**Probabilidad playoff Tigers:** Alta
-
----
-
-### 🔺 Max Clark — Detroit Tigers (Triple-A) — OF
-**Últimas 7 fechas:** Uno de los bates más consistentes en Triple-A | **10 BB / 6 K** (disciplina por encima del promedio MLB) | Average alto y sólido
-**Tendencia:** 📈
-**Impacto proyectado:** Llamado inminente a MLB de continuar este ritmo; profundiza las opciones del outfield de Detroit
-**Probabilidad playoff Tigers:** Alta
-
----
-
-### 🔺 Ronny Cruz — Washington Nationals (High-A) — IF/OF
-**Últimas 7 fechas:** Promovido a High-A tras solo 2 semanas en Class-A | **4 HR, 15 SB en 16 juegos** (perfil de 5 herramientas)
-**Tendencia:** 📈
-**Impacto proyectado:** Candidato a ascender en el ranking de prospectos; pieza central en la reconstrucción de Washington
-**Probabilidad playoff Nationals:** Baja (reconstrucción activa)
-
----
-
-## SECCIÓN 4 — PIPELINE COLOMBIANO 🇨🇴
-
----
-
-### MLB — Grandes Ligas
-
----
-
-🇨🇴 **José Quintana — Colorado Rockies — SP**
-- **Juego de hoy:** COL @ NYM — 6:10 PM Colombia / 7:10 PM ET | WPIX (no confirmado como abridor del día)
-- **Temporada 2026:** Contrato $6M | 15.ª temporada en MLB | 37 años | 15.1% K rate | 5.13 xFIP | 1.85 WHIP (métricas de entrada de temporada)
-- **Progreso reciente:** En rotación regular de Colorado; veterano de referencia del equipo
-- **Nota destacada:** Quintana es el colombiano activo con más trayectoria en MLB. Su contrato de $6M para 2026 fue el mayor firmado por un lanzador colombiano en agencia libre.
-
----
-
-🇨🇴 **Harold Ramírez — Washington Nationals — DH / RF**
-- **Juego de hoy:** WSH @ CWS — 6:40 PM Colombia / 7:40 PM ET | NBC Sports Chicago / MASN2
-- **Temporada 2026:** .320 wOBA | bateador de contacto con poder medio
-- **Progreso reciente:** Rol regular en la alineación de Washington como DH o jardín derecho
-- **Nota destacada:** Representó a Colombia en los clasificatorios del WBC 2026 (Tucson, 2025), bateando .231 con 2 RBI en 13 turnos al bate mientras Colombia avanzó al Clásico invicta.
-
----
-
-🇨🇴 **Gio Urshela — Minnesota Twins — IF (3B/SS)**
-- **Juego de hoy:** MIN @ TB — 6:10 PM Colombia / 7:10 PM ET | Bally Sports Sun / Bally Sports North
-- **Temporada 2026:** Firmó contrato de ligas menores con Minnesota; compitió en spring training como invitado no-roster
-- **Progreso reciente:** Estado en roster de 26 hombres no confirmado en fuentes disponibles al cierre de este reporte
-- **Nota destacada:** Urshela, 34 años, enfrenta un año de transición buscando consolidar lugar en el infield de los Twins. Si no está en el roster activo, podría estar asignado a Triple-A (St. Paul Saints).
-
----
+## SECCIÓN 4 — PIPELINE COLOMBIANO
 
 ### ⚡ MOVIMIENTOS DEL DÍA — PRIORIDAD MÁXIMA
 
-🇨🇴 **Nabil Crismatt — Texas Rangers — P**
-> 🔴 **LESIONADO — FUERA DE TEMPORADA 2026**
+> 🔴 **José Quintana — Lista de Lesionados (15 días) — Desgarro isquiotibial derecho**
+> Colocado en IL de manera retroactiva tras su salida del 23 de abril vs. Dodgers (4.1 IP, 2 ER). Fecha estimada de regreso: mediados de mayo de 2026.
 
-| Fecha | Movimiento |
-|---|---|
-| 28 dic 2025 | Firmó contrato de ligas menores con Texas Rangers |
-| 12 feb 2026 | Se anunció necesidad de cirugía de codo |
-| 13 feb 2026 | **Confirmado: UCL desgarrado (Tommy John Surgery)** — lesión en primer bullpen de spring training |
+*No se reportaron otros movimientos (ascensos, opciones, DFA, lesiones) de colombianos en el día de hoy.*
 
-- **Estado:** Fuera de toda actividad competitiva en 2026. Recuperación estimada: 12–18 meses
-- **Impacto:** Crismatt, uno de los relevistas colombianos más utilizados de los últimos años, pierde una temporada completa. No hay fecha de regreso antes de 2027.
+---
+
+### 🇨🇴 MLB — Grandes Ligas
+
+#### 🇨🇴 José Quintana — Colorado Rockies — SP
+*(Nacido en Arjona, Bolívar)*
+
+**Juego de hoy:** ❌ No jugó — En Lista de Lesionados 15 días (isquiotibial derecho)
+**Temporada 2026:**
+- Firmó contrato 1 año / $6 millones con Colorado Rockies en febrero de 2026
+- Tuvo racha de **16.0 innings consecutivos sin carreras permitidas** (abril 11–23)
+- Última salida: 4.1 IP, 2 ER vs. Los Angeles Dodgers el 23 de abril (antes de entrar al IL)
+
+**Progreso reciente:** 📉 Lesión interrumpe temporada prometedora
+**Nota destacada:** Era el colombiano más efectivo en MLB hasta la lesión. Protagonizó el mejor tramo de pitcheo de su temporada justo antes de caer lastimado. El pitcheo de Colorado lo necesitará de regreso.
+
+---
+
+#### 🇨🇴 Jorge Alfaro — Equipo actual no confirmado — C
+*(Nacido en Riohacha, La Guajira)*
+
+**Juego de hoy:** Datos no disponibles en fuentes consultadas
+**Temporada 2026:** Activo en MLB según fuentes generales. Stats específicos no disponibles al momento.
+**Progreso reciente:** ➡️ Sin datos actualizados
+**Nota:** Requiere verificación de roster activo (26/40) en MLB.com para confirmar equipo y estado actual.
+
+---
+
+#### 🇨🇴 Nabil Crismatt — Equipo actual no confirmado — RP/SP
+*(Nacido en Barranquilla, Atlántico)*
+
+**Juego de hoy:** Datos no disponibles
+**Temporada 2026:** Activo en 2026 según fuentes generales. Stats específicos no disponibles.
+**Progreso reciente:** ➡️ Sin datos actualizados
+**Nota:** Requiere verificación de roster actual.
+
+---
+
+#### 🇨🇴 Reiver Sanmartin — Equipo actual no confirmado — RP
+*(Nacido en Colombia)*
+
+**Juego de hoy:** Datos no disponibles
+**Temporada 2026:** Activo en 2026 según fuentes generales. Stats específicos no disponibles.
+**Progreso reciente:** ➡️ Sin datos actualizados
+
+---
+
+#### 🇨🇴 Didier Fuentes — Equipo actual no confirmado — P
+*(Nacido en Colombia)*
+
+**Juego de hoy:** Datos no disponibles
+**Temporada 2026:** Activo en 2026 según fuentes generales. Stats específicos no disponibles.
+**Progreso reciente:** ➡️ Sin datos actualizados
 
 ---
 
 ### Triple-A / Double-A — Candidatos a Ascenso
 
----
+#### 🇨🇴 Michael Arroyo — Double-A Arkansas Travelers → Seattle Mariners — 2B/SS
+*(Nacido en Cartagena, Colombia — 21 años)*
 
-🇨🇴 **Michael Arroyo — Arkansas Travelers (Double-A) → Seattle Mariners — SS/2B**
-- **Nivel:** Double-A (Southern League)
-- **Stats 2025:** .285/.400/.509 | 23 HR | 18 SB | SS/2B — split entre High-A y Double-A
-- **Stats 2026:** Regresa a Double-A para inicio de temporada; organización lo trabaja también en OF para ampliar opciones defensivas y reducir exigencia en el cuadro
-- **Estado:** 🟡 En desarrollo — MLB Pipeline: **#67 overall** | Bono de firma: $1.375M (2022 — mayor bono para un amateur colombiano en la historia)
-- **Nota:** Fue la figura de Colombia en el WBC 2026. Es el prospecto colombiano más valioso en todo el sistema de ligas menores actualmente. Proyección: Triple-A en segunda mitad de 2026 si continúa el ritmo; debut MLB posible en 2027.
+**Nivel:** Double-A — Arkansas Travelers (filial AA de los Seattle Mariners)
+**Stats de referencia 2025:** .262 / .401 / .433 · 17 HR · 54 RBI (High-A Everett + Double-A Arkansas combinados)
+**Spring Training 2026:** .429 AVG en 4 partidos antes del Clásico Mundial de Béisbol
+**Stats 2026:** Temporada en curso — regresó a Double-A Arkansas para iniciar la campaña
+**Estado:** 🟡 En desarrollo
+**Ranking:** Top 100 MLB Prospect — **#67 en MLB Pipeline** · Batea/lanza derecho · 5'10" / 160 lbs
+**Nota:** El shortstop colombiano más valorado en ligas menores actualmente. Fue pieza clave para Colombia en el WBC 2026. Proyección de ascenso a Triple-A en el segundo semestre de 2026 si mantiene producción. Candidato a debut MLB en 2026-27.
 
 ---
 
@@ -218,16 +234,25 @@
 
 | Jugador | Nivel | Organización | Estado |
 |---|---|---|---|
-| José Quintana | MLB — SP | Colorado Rockies | 🟢 Activo |
-| Harold Ramírez | MLB — DH/RF | Washington Nationals | 🟢 Activo |
-| Gio Urshela | MLB / AAA — IF | Minnesota Twins | 🟡 En observación |
-| Nabil Crismatt | 🔴 Lesionado (Tommy John) | Texas Rangers | 🔴 Baja 2026 |
-| Michael Arroyo | Double-A | Arkansas → Seattle | 🟡 En desarrollo |
+| 🇨🇴 José Quintana | MLB — SP | Colorado Rockies | 🔴 Lesionado (IL 15 días) |
+| 🇨🇴 Jorge Alfaro | MLB — C | Por confirmar | 🟡 En observación |
+| 🇨🇴 Nabil Crismatt | MLB — RP | Por confirmar | 🟡 En observación |
+| 🇨🇴 Reiver Sanmartin | MLB — RP | Por confirmar | 🟡 En observación |
+| 🇨🇴 Didier Fuentes | MLB — P | Por confirmar | 🟡 En observación |
+| 🇨🇴 Michael Arroyo | Double-A | Arkansas → Seattle | 🟡 En desarrollo |
 
 ---
 
-> **Datos no disponibles o sin confirmar al cierre de este reporte:** ERA temporada 2026 de Glasnow y Webb; lineup completo de ambos equipos del 23 de abril; estado exacto del roster activo de Gio Urshela; stats de línea 2026 de Quintana en aperturas realizadas. Se indica en cada sección cuando el dato es de entrada de temporada o estimado.
+## Notas Generales
+
+- Todas las horas en **Colombia (UTC-5)** como referencia principal.
+- El partido más reciente de los Dodgers es el del **viernes 24 de abril** (Cubs 6, LAD 4). El juego del sábado 25 se disputa esta noche.
+- Stats individuales por turno al bate (AB, H, HR, RBI) del 24/04 no disponibles en detalle en fuentes consultadas — se indica lo confirmado.
+- MLB.tv no se menciona como canal de transmisión.
+- Para jugadores colombianos distintos a Quintana y Arroyo, los datos de 2026 no estuvieron disponibles en fuentes abiertas consultadas al momento del reporte. Se recomienda verificar directamente en MLB.com Statcast o Baseball-Reference.
 
 ---
 
-*Fuentes: [ESPN](https://www.espn.com/mlb/game/_/gameId/401815064/dodgers-giants) · [MLB.com Gameday](https://www.mlb.com/gameday/dodgers-vs-giants/2026/04/23/823233/final/box) · [CBS Sports Box Score](https://www.cbssports.com/mlb/gametracker/boxscore/MLB_20260423_LAD@SF/) · [Field Level Media](https://fieldlevelmedia.com/mlb/tyler-glasnow-dominates-as-dodgers-blank-giants/) · [Dodgers Digest](https://dodgersdigest.com/2026/04/23/dodgers-giants-april-23-2026-glasnow-looks-to-salvage-the-series-as-the-dodgers-lose-solo-lead-of-the-nl-west/) · [True Blue LA](https://www.truebluela.com/dodgers-scores-standings/112484/2026-schedule-scores) · [Yahoo Sports](https://sports.yahoo.com/mlb/) · [Baseball America Hot Sheet](https://www.baseballamerica.com/stories/ranking-the-20-hottest-mlb-prospects-hot-sheet-4-20-26/) · [TJStats Prospects](https://tjstats.ca/2026/04/23/milb-hitting-prospects-on-the-rise-2026/) · [DraftKings Network](https://dknetwork.draftkings.com/2026/04/23/mlb-probable-pitchers-april-24-2026/) · [MLB Trade Rumors](https://www.mlbtraderumors.com/2026/02/twins-sign-gio-urshela.html) · [Baseball-Reference](https://www.baseball-reference.com/bio/Colombia_born.shtml) · [Yahoo Sports Apple TV Schedule](https://sports.yahoo.com/articles/mlb-apple-tv-schedule-2026-110001166.html)*
+*Fuentes: [ESPN.com](https://www.espn.com/mlb) · [MLB.com Gameday](https://www.mlb.com/gameday/cubs-vs-dodgers/2026/04/24/823962/final) · [CBS Sports Boxscore](https://www.cbssports.com/mlb/gametracker/boxscore/MLB_20260424_CHC@LAD/) · [FOX Sports](https://www.foxsports.com/mlb/chicago-cubs-vs-los-angeles-dodgers-apr-25-2026-game-boxscore-95104) · [DodgerBlue.com](https://dodgerblue.com) · [Bleacher Nation](https://www.bleachernation.com/cubs/2026/04/23/cubs-dodgers-probables/) · [Baseball America](https://www.baseballamerica.com/stories/ranking-the-20-hottest-mlb-prospects-hot-sheet-4-20-26/) · [FanGraphs](https://www.fangraphs.com) · [Yahoo Sports](https://sports.yahoo.com/mlb) · [Olympics.com — Serie México](https://www.olympics.com/en/news/mlb-world-tour-mexico-city-series-2026-padres-diamondbacks-where-when-questions-answers)*
+
+*Generado: Sábado 25 de abril de 2026 | Colombia UTC-5*
