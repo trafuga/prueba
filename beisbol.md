@@ -215,7 +215,7 @@ Los Angeles Dodgers 4
 
 ---
 
-### 🇨🇴 Triple-A / Double-A — Candidatos a Ascenso
+### Triple-A / Double-A — Candidatos a Ascenso
 
 #### 🇨🇴 Michael Arroyo — Double-A Arkansas Travelers → Seattle Mariners — 2B/SS
 *(Nacido en Cartagena, Colombia — 21 años)*
@@ -230,7 +230,7 @@ Los Angeles Dodgers 4
 
 ---
 
-### Resumen del Pipeline Colombiano
+### Resumen del Pipeline 🇨🇴
 
 | Jugador | Nivel | Organización | Estado |
 |---|---|---|---|
